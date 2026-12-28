@@ -1,0 +1,20 @@
+[package]
+name = "pdf_splitter"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/Kilian654/pdf-splitter"
+description = "PDF ins Fenster ziehen -> jede Seite wird eine eigene PDF"
+
+[dependencies]
+anyhow = "1"
+fltk = { version = "1.5", features = ["fltk-bundled"] }
+lopdf = "0.47"
+percent-encoding = "2"
+
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+codegen-units = 1

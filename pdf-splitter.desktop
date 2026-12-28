@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=PDF Splitter
+Comment=Save every page of a PDF as its own file
+Comment[de]=PDF reinziehen, jede Seite wird eine eigene PDF
+Exec=pdf_splitter %F
+Icon=application-pdf
+Terminal=false
+MimeType=application/pdf;
+Categories=Office;
